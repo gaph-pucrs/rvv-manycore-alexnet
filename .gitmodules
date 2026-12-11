@@ -2,3 +2,7 @@
 	path = Memphis-V
 	url = https://github.com/gaph-pucrs/Memphis-V.git
 	branch = lmfrnet-port
+[submodule "tools/alexnet-utils"]
+	path = tools/alexnet-utils
+	url = https://github.com/santosantonio1/alexnet-utils.git
+	branch = main

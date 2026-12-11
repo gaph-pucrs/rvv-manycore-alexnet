@@ -1,0 +1,6 @@
+# generate.py outputs
+/results/tab/
+/results/fig/
+/results/csv/
+# single-core run logs (RS5/sim)
+/results/single_core/

@@ -1,8 +1,9 @@
 [submodule "Memphis-V"]
 	path = Memphis-V
 	url = https://github.com/gaph-pucrs/Memphis-V.git
-	branch = lmfrnet-port
 [submodule "tools/alexnet-utils"]
 	path = tools/alexnet-utils
 	url = https://github.com/santosantonio1/alexnet-utils.git
-	branch = main
+[submodule "RS5"]
+	path = RS5
+	url = https://github.com/gaph-pucrs/RS5.git

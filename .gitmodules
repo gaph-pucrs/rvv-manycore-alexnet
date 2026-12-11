@@ -1,0 +1,4 @@
+[submodule "Memphis-V"]
+	path = Memphis-V
+	url = https://github.com/gaph-pucrs/Memphis-V.git
+	branch = lmfrnet-port

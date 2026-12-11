@@ -58,6 +58,7 @@ each `<cfg>`, with `VEn=0 VLEN=64` for scalar and `VEn=1 VLEN=<64|128|256>` for 
 
 ```console
 cd RS5/sim
+mkdir -p ../../results/single_core
 make compile-alexnet run-alexnet VEn=1 VLEN=128 | sed -n '/-- RUN/,$p' > ../../results/single_core/v128.log
 ```
 
